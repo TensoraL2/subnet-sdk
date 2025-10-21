@@ -1,0 +1,54 @@
+{
+  "name": "@tensora/subnet-sdk",
+  "version": "1.0.0",
+  "description": "SDK for interacting with Tensora SubnetRegistry on BSC",
+  "type": "module",
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsup src/index.ts --format cjs,esm --clean",
+    "dev": "tsup src/index.ts --format cjs,esm --watch",
+    "test": "vitest",
+    "lint": "eslint src --ext .ts",
+    "format": "prettier --write \"src/**/*.ts\"",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "tensora",
+    "subnet",
+    "bsc",
+    "blockchain",
+    "web3"
+  ],
+  "author": "TensoraL2",
+  "license": "MIT",
+  "dependencies": {
+    "viem": "^2.7.12",
+    "abitype": "^1.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "@typescript-eslint/eslint-plugin": "^6.13.1",
+    "@typescript-eslint/parser": "^6.13.1",
+    "eslint": "^8.54.0",
+    "eslint-config-prettier": "^9.0.0",
+    "prettier": "^3.1.0",
+    "tsup": "^8.0.1",
+    "typescript": "^5.3.2",
+    "vitest": "^1.0.1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/TensoraL2/subnet-sdk.git"
+  },
+  "bugs": {
+    "url": "https://github.com/TensoraL2/subnet-sdk/issues"
+  },
+  "homepage": "https://github.com/TensoraL2/subnet-sdk#readme"
+}
+
